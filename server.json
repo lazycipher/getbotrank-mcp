@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lazycipher/getbotrank-free-tools",
+  "title": "GetBotRank Free AI Search Tools",
+  "description": "Free, no-auth tools for AI search visibility: robots.txt, schema, rendering, sitemap, PageSpeed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getbotrank.com/tools",
+  "repository": {
+    "url": "https://github.com/lazycipher/getbotrank-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.getbotrank.com/mcp/free"
+    }
+  ]
+}
