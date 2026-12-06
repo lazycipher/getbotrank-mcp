@@ -47,8 +47,6 @@ Clients that only speak stdio can use a bridge such as `mcp-remote`:
 | `validate_sitemap` | Finds and validates sitemaps, counts URLs, status-checks a sample of up to 50 and checks hreflang reciprocity. |
 | `score_citability` | Scores each passage of a page for how easily answer engines can quote it. Deterministic heuristics. |
 | `get_og_card_data` | Returns the title, description and favicon for a 1200x630 social card (data only, not an image). |
-| `check_page_speed` | Google PageSpeed Insights: mobile and desktop scores, Core Web Vitals, field data and top fixes. |
-| `check_common_crawl` | Checks whether a domain appears in recent Common Crawl crawls and whether robots.txt blocks CCBot. |
 | `check_entity` | Looks up a brand on Wikidata and Wikipedia and checks Organization sameAs links. |
 | `verify_indexnow_key` | Checks that an IndexNow key file is hosted correctly, or suggests a key. Sends nothing. |
 | `submit_indexnow` | Submits up to 100 URLs to IndexNow, only if the key file verifies. |
